@@ -8,94 +8,227 @@
 </head>
 <body>
   <section>
-    <h1>Welcome to the Ultimate Quiz!</h1>
-    <p>Test yourself with 10 random questions</p>
-    <label>ENTER YOUR NAME : </label>
-    <input type="text" placeholder="ENTER YOUR NAME">
-    <button>let’s go !</button>
+    <h1 id="h1">Welcome to the Ultimate Quiz!</h1>
+    <p id="para1">Test yourself with 10 random questions</p>
+    <br>
+    <div id="registration">
+      <label id="label1">ENTER YOUR NAME : </label>
+      <input type="text" placeholder="ENTER YOUR NAME" id="name">
+      <br><br>
+      <button id="click">let’s go to start !</button>
+    </div>
   </section>
   <section id="questions">
+    <p id="counter">Question 1/10</p>
     <div>
-      <ol>
-        <li>
+      <ul>
+        <li class="q" data-answer="a">
           <h3>What is the capital of Palestine ?</h3>
           <label><input type="radio" name="q1" value="a.">Jerusalem</label><br>
           <label><input type="radio" name="q1" value="b.">Ramallah</label><br>
           <label><input type="radio" name="q1" value="c.">Gaza</label><br>
           <label><input type="radio" name="q1" value="d.">Nablus</label>
-        </li>
-        <li>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li >
+        
+        <li class="q" data-answer="d">
           <h3>Which animal is known as the king of the jungle ?</h3>
           <label><input type="radio" name="q2" value="a.">Tiger</label><br>
           <label><input type="radio" name="q2" value="b.">Elephant</label><br>
           <label><input type="radio" name="q2" value="c.">Bear</label><br>
           <label><input type="radio" name="q2" value="d.">Lion</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
+        
+        <li class="q" data-answer="c">
           <h3>How many months are there in 5 years?</h3>
           <label><input type="radio" name="q3" value="a.">70</label><br>
           <label><input type="radio" name="q3" value="b.">50</label><br>
           <label><input type="radio" name="q3" value="c.">60</label><br>
           <label><input type="radio" name="q3" value="d.">40</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
+        
+        <li class="q"  data-answer="a">
           <h3>How many days are there in 7 week?</h3>
           <label><input type="radio" name="q4" value="a.">49</label><br>
           <label><input type="radio" name="q4" value="b.">70</label><br>
           <label><input type="radio" name="q4" value="c.">35</label><br>
           <label><input type="radio" name="q4" value="d.">28</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
+        
+        <li class="q" data-answer="c">
           <h3>Which planet do we live on?</h3>
           <label><input type="radio" name="q5" value="a.">Mars</label><br>
           <label><input type="radio" name="q5" value="b.">Venus</label><br>
           <label><input type="radio" name="q5" value="c.">Earth</label><br>
           <label><input type="radio" name="q5" value="d.">Jupiter</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
-          <h3>What is 12 * 3?</h3>
+        
+        <li class="q" data-answer="d">
+          <h3>What is the result of 12 * 3?</h3>
           <label><input type="radio" name="q6" value="a.">12</label><br>
           <label><input type="radio" name="q6" value="b.">24</label><br>
           <label><input type="radio" name="q6" value="c.">48</label><br>
           <label><input type="radio" name="q6" value="d.">36</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
+        
+        <li class="q" data-answer="c">
           <h3>Which season is usually the coldest?</h3>
           <label><input type="radio" name="q7" value="a.">Summer</label><br>
           <label><input type="radio" name="q7" value="b.">Spring</label><br>
           <label><input type="radio" name="q7" value="c.">Winter</label><br>
           <label><input type="radio" name="q7" value="d.">Autumn</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
+        
+        <li class="q" data-answer="b">
           <h3>Which fruit is yellow and long?</h3>
-          <label><input type="radio" name="q7" value="a.">Apple</label><br>
-          <label><input type="radio" name="q7" value="b.">Banana</label><br>
-          <label><input type="radio" name="q7" value="c.">Orange</label><br>
-          <label><input type="radio" name="q7" value="d.">Grape</label>
+          <label><input type="radio" name="q8" value="a.">Apple</label><br>
+          <label><input type="radio" name="q8" value="b.">Banana</label><br>
+          <label><input type="radio" name="q8" value="c.">Orange</label><br>
+          <label><input type="radio" name="q8" value="d.">Grape</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
+        
+        <li class="q" data-answer="a">
           <h3>What do we drink when we are thirsty?</h3>
-          <label><input type="radio" name="q7" value="a.">Water</label><br>
-          <label><input type="radio" name="q7" value="b.">Sand</label><br>
-          <label><input type="radio" name="q7" value="c.">Stone</label><br>
-          <label><input type="radio" name="q7" value="d.">Wood</label>
+          <label><input type="radio" name="q9" value="a.">Water</label><br>
+          <label><input type="radio" name="q9" value="b.">Sand</label><br>
+          <label><input type="radio" name="q9" value="c.">Stone</label><br>
+          <label><input type="radio" name="q9" value="d.">Wood</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-        <li>
+        
+        <li class="q" data-answer="b">
           <h3>Which color is the sky on a clear day?</h3>
-          <label><input type="radio" name="q7" value="a.">Green</label><br>
-          <label><input type="radio" name="q7" value="b.">Blue</label><br>
-          <label><input type="radio" name="q7" value="c.">Red</label><br>
-          <label><input type="radio" name="q7" value="d.">Yellow</label>
+          <label><input type="radio" name="q10" value="a.">Green</label><br>
+          <label><input type="radio" name="q10" value="b.">Blue</label><br>
+          <label><input type="radio" name="q10" value="c.">Red</label><br>
+          <label><input type="radio" name="q10" value="d.">Yellow</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
         </li>
-      </ol>
+
+        <li class="q" data-answer="b">
+          <h3>Which animal says "Meow"?</h3>
+          <label><input type="radio" name="q11" value="a.">Dog</label><br>
+          <label><input type="radio" name="q11" value="b.">Cat</label><br>
+          <label><input type="radio" name="q11" value="c.">Cow</label><br>
+          <label><input type="radio" name="q11" value="d.">Horse</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="b">
+          <h3>How many legs does a spider have?</h3>
+          <label><input type="radio" name="q12" value="a.">6</label><br>
+          <label><input type="radio" name="q12" value="b.">8</label><br>
+          <label><input type="radio" name="q12" value="c.">10</label><br>
+          <label><input type="radio" name="q12" value="d.">4</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="b">
+          <h3>What do bees make?</h3>
+          <label><input type="radio" name="q13" value="a.">Milk</label><br>
+          <label><input type="radio" name="q13" value="b.">Honey</label><br>
+          <label><input type="radio" name="q13" value="c.">Bread</label><br>
+          <label><input type="radio" name="q13" value="d.">Water</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="a">
+          <h3>Which shape has four sides?</h3>
+          <label><input type="radio" name="q14" value="a.">Square</label><br>
+          <label><input type="radio" name="q14" value="b.">Triangle</label><br>
+          <label><input type="radio" name="q14" value="c.">Circle</label><br>
+          <label><input type="radio" name="q14" value="d.">Rectangle</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="b">
+          <h3>Which animal can fly?</h3>
+          <label><input type="radio" name="q15" value="a.">Dog</label><br>
+          <label><input type="radio" name="q15" value="b.">Bird</label><br>
+          <label><input type="radio" name="q15" value="c.">Elephant</label><br>
+          <label><input type="radio" name="q15" value="d.">Lion</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="a">
+          <h3>Which part of the body do we use to see?</h3>
+          <label><input type="radio" name="q16" value="a.">Eyes</label><br>
+          <label><input type="radio" name="q16" value="b.">Ears</label><br>
+          <label><input type="radio" name="q16" value="c.">Hands</label><br>
+          <label><input type="radio" name="q16" value="d.">Feet</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="c">
+          <h3>Which vehicle flies in the sky?</h3>
+          <label><input type="radio" name="q17" value="a.">Car</label><br>
+          <label><input type="radio" name="q17" value="b.">Boat</label><br>
+          <label><input type="radio" name="q17" value="c.">Airplane</label><br>
+          <label><input type="radio" name="q17" value="d.">Bicycle</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="c">
+          <h3>Which meal do we usually eat in the morning?</h3>
+          <label><input type="radio" name="q18" value="a.">Dinner</label><br>
+          <label><input type="radio" name="q18" value="b.">Lunch</label><br>
+          <label><input type="radio" name="q18" value="c.">Breakfast</label><br>
+          <label><input type="radio" name="q18" value="d.">Snack</label>
+          <br> 
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="b">
+          <h3>What do we use to write on paper?</h3>
+          <label><input type="radio" name="q19" value="a.">Spoon</label><br>
+          <label><input type="radio" name="q19" value="b.">Pencil</label><br>
+          <label><input type="radio" name="q19" value="c.">Plate</label><br>
+          <label><input type="radio" name="q19" value="d.">Cup</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+        
+        <li class="q" data-answer="a">
+          <h3>Which place do children go to learn?</h3>
+          <label><input type="radio" name="q20" value="a.">School</label><br>
+          <label><input type="radio" name="q20" value="b.">Market</label><br>
+          <label><input type="radio" name="q20" value="c.">Hospital</label><br>
+          <label><input type="radio" name="q20" value="d.">Airport</label>
+          <br>
+          <button class="next-q">Move to the next question</button>
+        </li>
+      </ul>
     </div>
-  </section>
-  <section>
-    <h3>Leaderboard</h3>
-    <ul style="list-style-type: none;">
-      <li>Aya: 90 </li>
-      <li>Maha: 85 </li>
-    </ul>
-  </section>
+  </section>  
+  <div id="result" style="display:none">
+    <h2>Leaderboard</h2>
+    <p id="finalScore"></p>
+    <p id="playerResult"></p>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
