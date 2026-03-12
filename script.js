@@ -55,10 +55,15 @@ function checkAnswer(q){
     }
 }
 
+let qArray = Array.from(questions)
+
 next.forEach((nextq)=>{
   nextq.addEventListener("click",()=>{
-    checkAnswer(questions[random])
-    questions[random].style.display = "none"
+    checkAnswer(qArray[random])
+    qArray[random].style.display = "none"
+    // remove answered Qs
+    qArray.splice(random,1)
+
     counter++
     document.getElementById("counter").textContent = `Question ${counter}/10`
     if(counter >= 10){
@@ -68,9 +73,9 @@ next.forEach((nextq)=>{
       document.getElementById("playerResult").textContent = `${playerName[0]}!`
       return
     }
-    random = Math.floor(Math.random()*questions.length)
+    random = Math.floor(Math.random()*qArray.length)
     console.log
-    questions[random].style.display = "block"
+    qArray[random].style.display = "block"
 
     
   })
